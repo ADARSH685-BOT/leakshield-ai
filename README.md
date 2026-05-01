@@ -185,4 +185,4 @@ We welcome contributions! Please read our contributing guidelines before submitt
 
 *LeakShield AI* - Protecting your data with intelligent, real-time detection and prevention.
 
-For questions and support: rohanyadav1219@gmail.com , akshatthakur823@gmail.com , bhaveshkumar010107@gmail.com
+
