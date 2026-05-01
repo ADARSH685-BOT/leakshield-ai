@@ -1,0 +1,150 @@
+html {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0D0B14;
+    color: #E0E0E0;
+    overflow-x: hidden;
+}
+
+.glass-nav {
+    background: rgba(22, 19, 34, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-gradient-text {
+    background: linear-gradient(90deg, #C77DFF 0%, #A993FF 50%, #7A52FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.pricing-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease;
+    transform: translateY(20px);
+    opacity: 0;
+}
+
+.pricing-card.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #8A2BE2;
+    box-shadow: 0 20px 40px rgba(138, 43, 226, 0.3);
+}
+
+.pricing-card.featured {
+    background: rgba(138, 43, 226, 0.1);
+    border: 2px solid #8A2BE2;
+}
+
+.pricing-card.featured.visible {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.pricing-card.featured:hover {
+    transform: translateY(-18px) scale(1.05);
+}
+
+.best-deal-badge {
+    background: linear-gradient(135deg, #8B5CF6, #A855F7);
+    animation: pulse 2s infinite;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #8B5CF6, #A855F7, #C084FC);
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+}
+
+.cta-button-secondary {
+    border: 2px solid rgba(168, 85, 247, 0.5);
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.3s ease;
+}
+
+.cta-button-secondary:hover {
+    border-color: #A855F7;
+    background: rgba(168, 85, 247, 0.1);
+}
+
+.comparison-table {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+}
+
+.feature-row {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.feature-row:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.check-icon {
+    color: #10B981;
+}
+
+.cross-icon {
+    color: #EF4444;
+}
+
+.animate-fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.toggle-btn.active {
+    background-color: #8B5CF6;
+    color: white;
+}
+
+@keyframes rotate {
+    100% {
+        transform: rotate(1turn);
+    }
+}
+
+.rainbow::before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    left: -50%;
+    top: -50%;
+    width: 200%;
+    height: 200%;
+    background-position: 100% 50%;
+    background-repeat: no-repeat;
+    background-size: 50% 30%;
+    filter: blur(6px);
+    background-image: linear-gradient(#C77DFF, #7A52FF);
+    animation: rotate 4s linear infinite;
+}

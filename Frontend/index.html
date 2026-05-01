@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeakShield AI - Context-Aware Data Leak Prevention</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lenis@1/dist/lenis.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased">
+    <div id="loader">
+        <div id="loader-content">
+            <div class="logo">LeakShield AI</div>
+            <div class="subtitle">Loading...</div>
+        </div>
+    </div>
+
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden">
+        <div
+            class="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-purple-600/30 rounded-full filter blur-3xl opacity-50 animate-pulse">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-1/3 h-1/3 bg-indigo-600/30 rounded-full filter blur-3xl opacity-40 animate-pulse animation-delay-4000">
+        </div>
+    </div>
+
+    <header class="fixed top-4  left-1/2 -translate-x-1/2 w-[95%] max-w-5xl z-50">
+        <nav class="glass-nav rounded-full px-6 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <svg class="w-7 h-7 text-purple-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" />
+                </svg>
+                <span class="text-white text-lg font-bold tracking-wide">LeakShield AI</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-6 text-sm">
+                <a href="index.html" class="text-purple-300 font-semibold">Home</a>
+                <a href="#features" class="text-gray-300 hover:text-white transition">Features</a>
+                <a href="pricing.html" class="text-gray-300 hover:text-white transition">Pricing</a>
+                <a href="dashboard.html" class="text-gray-300 hover:text-white transition">Dashboard</a>
+
+                <div
+                    class="rainbow relative z-0 bg-white/15 overflow-hidden p-0.5 flex items-center justify-center rounded-full hover:scale-105 transition duration-300 active:scale-100">
+                    <button onclick="window.location.href='signin.html'"
+                        class="px-4 py-2 text-sm text-white rounded-full font-medium bg-gray-900/80 backdrop-blur">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+
+            <button class="md:hidden text-white">
+                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-24">
+        <section class="hero-section">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-5xl mx-auto">
+                    <span
+                        class="inline-block bg-purple-500/10 text-purple-300 text-sm font-semibold px-4 py-2 rounded-full mb-8">
+                        🚀 Real-time Protection
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-8 leading-tight">
+                        Context-Aware Data Leak
+                        <span class="hero-gradient-text">Prevention</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed">
+                        Protect your code, chats, and docs before leaks happen. Our AI understands context to provide
+                        unparalleled security for modern teams.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                        <button id="start-trial-btn"
+                            class="cta-button text-white font-semibold px-10 py-5 rounded-2xl text-lg">
+                            Start Free Trial →
+                        </button>
+                        <button
+                            class="cta-button-secondary text-purple-300 hover:text-white font-semibold px-10 py-5 rounded-2xl text-lg"
+                            onclick="window.open('https://drive.google.com/file/d/1P3t4gtJTaSG6ESxtExGGzJEgRvct0Z9S/view?usp=sharing', '_blank')">
+                            Watch Demo
+                        </button>
+                    </div>
+
+                    <div class="mt-16">
+                        <p class="text-gray-500 text-sm mb-4">Scroll down to explore our features</p>
+                        <div class="animate-bounce">
+                            <svg class="w-6 h-6 text-purple-400 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20">
+                    <span
+                        class="inline-block bg-purple-500/10 text-purple-300 text-sm font-semibold px-4 py-2 rounded-full mb-6">
+                        ⚡ Features
+                    </span>
+                    <h2 class="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight">
+                        Advanced Security
+                        <span class="hero-gradient-text">Built for You</span>
+                    </h2>
+                    <p class="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                        AI-powered data protection with real-time threat detection and compliance.
+                    </p>
+                </div>
+
+                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+                    <div class="feature-card p-10 rounded-3xl text-left group">
+                        <div
+                            class="inline-block p-4 rounded-2xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 mb-8 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-white mb-4 text-2xl">Real-time Prevention</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                            Instant leak detection and blocking across platforms.
+                        </p>
+                    </div>
+
+                    <div class="feature-card p-10 rounded-3xl text-left group">
+                        <div
+                            class="inline-block p-4 rounded-2xl bg-gradient-to-br from-blue-500/20 to-cyan-500/20 mb-8 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-10 h-10 text-blue-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-white mb-4 text-2xl">AI Context Awareness</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                            Understands data context to reduce false positives.
+                        </p>
+                    </div>
+
+                    <div class="feature-card p-10 rounded-3xl text-left group">
+                        <div
+                            class="inline-block p-4 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-teal-500/20 mb-8 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-10 h-10 text-emerald-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-white mb-4 text-2xl">Unified Dashboard</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                            Centralized monitoring with analytics.
+                        </p>
+                    </div>
+
+                    <div class="feature-card p-10 rounded-3xl text-left group">
+                        <div
+                            class="inline-block p-4 rounded-2xl bg-gradient-to-br from-orange-500/20 to-red-500/20 mb-8 group-hover:scale-110 transition-transform duration-300">
+                            <svg class="w-10 h-10 text-orange-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-bold text-white mb-4 text-2xl">Compliance-Ready</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                            Meets GDPR, HIPAA, SOX with automated reporting.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 trusted-by-section">
+            <div class="container mx-auto px-6">
+                <p class="text-center text-gray-400 text-sm font-semibold mb-8 tracking-wider">TRUSTED BY TEAMS AT
+                    FORWARD-THINKING COMPANIES</p>
+                <div class="trusted-logos">
+                    <div class="logos-container">
+                        <div class="marquee-group">
+                            <div class="logo-item" title="Palo Alto Networks">
+                                <img src="./frontendAssests/paloalto.png" alt="Palo Alto Networks Logo">
+                            </div>
+                            <div class="logo-item" title="CrowdStrike">
+                                <img src="./frontendAssests/CRWD_BIG.D.png" alt="CrowdStrike Logo">
+                            </div>
+                            <div class="logo-item" title="Fortinet">
+                                <img src="./frontendAssests/fortinet.png" alt="Fortinet Logo">
+                            </div>
+                            <div class="logo-item" title="Zscaler">
+                                <img src="./frontendAssests/zscaler.png" alt="Zscaler Logo">
+                            </div>
+                            <div class="logo-item" title="Okta">
+                                <img src="./frontendAssests/okta.png" alt="Okta Logo">
+                            </div>
+                            <div class="logo-item" title="Splunk">
+                                <img src="./frontendAssests/splunk.png" alt="Splunk Logo">
+                            </div>
+                            <div class="logo-item" title="Mandiant">
+                                <img src="./frontendAssests/Mandiant-Logo-White.png" alt="Mandiant Logo">
+                            </div>
+                            <div class="logo-item" title="Tenable">
+                                <img src="./frontendAssests/TENB_BIG.D.png" alt="Tenable Logo">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">A Simple, Powerful Process</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-20">Our AI-powered system works seamlessly in the
+                    background to protect your data at every step</p>
+
+                <div class="process-flow-bg rounded-3xl p-8 md:p-12 max-w-6xl mx-auto">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                        <div class="process-step flex flex-col items-center text-center">
+                            <div class="relative mb-6">
+                                <div class="absolute inset-0 bg-purple-600/20 rounded-2xl blur-xl"></div>
+                                <div
+                                    class="relative flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-sm">
+                                    <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg"
+                                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-white text-lg">User Action</h4>
+                                <p class="text-gray-400 text-sm max-w-32">Employee initiates data sharing or
+                                    communication</p>
+                            </div>
+                        </div>
+
+                        <div class="hidden lg:block">
+                            <div class="process-arrow w-16 h-0.5 relative">
+                                <div
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-purple-400 rounded-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="process-step flex flex-col items-center text-center">
+                            <div class="relative mb-6">
+                                <div class="absolute inset-0 bg-purple-600/20 rounded-2xl blur-xl"></div>
+                                <div
+                                    class="relative flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-sm">
+                                    <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg"
+                                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-white text-lg">Pre-check</h4>
+                                <p class="text-gray-400 text-sm max-w-32">System scans content before transmission</p>
+                            </div>
+                        </div>
+
+                        <div class="hidden lg:block">
+                            <div class="process-arrow w-16 h-0.5 relative">
+                                <div
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-purple-400 rounded-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="process-step flex flex-col items-center text-center">
+                            <div class="relative mb-6">
+                                <div class="absolute inset-0 bg-purple-600/20 rounded-2xl blur-xl"></div>
+                                <div
+                                    class="relative flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-sm">
+                                    <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg"
+                                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 14.5M9.75 18.369h4.5v-2.25A2.25 2.25 0 0112 13.875a2.25 2.25 0 01-2.25 2.244zm0 0h-5.25A2.25 2.25 0 012.25 16.12a2.25 2.25 0 012.244-2.25m0 0V18.369" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-white text-lg">AI Detector</h4>
+                                <p class="text-gray-400 text-sm max-w-32">Context-aware AI analyzes potential risks</p>
+                            </div>
+                        </div>
+
+                        <div class="hidden lg:block">
+                            <div class="process-arrow w-16 h-0.5 relative">
+                                <div
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-purple-400 rounded-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="process-step flex flex-col items-center text-center">
+                            <div class="relative mb-6">
+                                <div class="absolute inset-0 bg-purple-600/20 rounded-2xl blur-xl"></div>
+                                <div
+                                    class="relative flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-sm">
+                                    <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg"
+                                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-white text-lg">Policy Engine</h4>
+                                <p class="text-gray-400 text-sm max-w-32">Applies custom security policies automatically
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="hidden lg:block">
+                            <div class="process-arrow w-16 h-0.5 relative">
+                                <div
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-purple-400 rounded-full">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="process-step flex flex-col items-center text-center">
+                            <div class="relative mb-6">
+                                <div class="absolute inset-0 bg-purple-600/20 rounded-2xl blur-xl"></div>
+                                <div
+                                    class="relative flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-sm">
+                                    <svg class="w-10 h-10 text-purple-300" xmlns="http://www.w3.org/2000/svg"
+                                        fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-white text-lg">Dashboard</h4>
+                                <p class="text-gray-400 text-sm max-w-32">Real-time monitoring and detailed reports</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 pt-8 border-t border-purple-500/20">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                            <div class="space-y-2">
+                                <div
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-green-500/20 text-green-400 text-sm font-bold">
+                                    ✓</div>
+                                <p class="text-gray-300 text-sm"><span class="font-semibold text-white">Zero False
+                                        Positives:</span> Advanced AI reduces interruptions</p>
+                            </div>
+                            <div class="space-y-2">
+                                <div
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold">
+                                    ⚡</div>
+                                <p class="text-gray-300 text-sm"><span class="font-semibold text-white">Sub-second
+                                        Response:</span> Instantaneous threat detection</p>
+                            </div>
+                            <div class="space-y-2">
+                                <div
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold">
+                                    🛡️</div>
+                                <p class="text-gray-300 text-sm"><span class="font-semibold text-white">Complete
+                                        Coverage:</span> All platforms, all data types</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

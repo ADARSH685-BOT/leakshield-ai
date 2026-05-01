@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - LeakShield AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="pricing.css">
+</head>
+
+<body class="antialiased">
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden">
+        <div
+            class="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-purple-600/30 rounded-full filter blur-3xl opacity-50 animate-pulse">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-1/3 h-1/3 bg-indigo-600/30 rounded-full filter blur-3xl opacity-40 animate-pulse animation-delay-4000">
+        </div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/4 h-1/4 bg-violet-600/20 rounded-full filter blur-3xl opacity-30">
+        </div>
+    </div>
+
+    <header class="fixed top-4  left-1/2 -translate-x-1/2 w-[95%] max-w-5xl z-50">
+        <nav class="glass-nav rounded-full px-6 py-3 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <svg class="w-7 h-7 text-purple-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" />
+                </svg>
+                <span class="text-white text-lg font-bold tracking-wide">LeakShield AI</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-6 text-sm">
+                <a href="index.html" class="text-gray-300 hover:text-white transition">Home</a>
+                <a href="index.html#features" class="text-gray-300 hover:text-white transition">Features</a>
+                <a href="pricing.html" class="text-purple-300 font-semibold">Pricing</a>
+                <a href="dashboard.html" class="text-gray-300 hover:text-white transition">Dashboard</a>
+
+                <div
+                    class="rainbow relative z-0 bg-white/15 overflow-hidden p-0.5 flex items-center justify-center rounded-full hover:scale-105 transition duration-300 active:scale-100">
+                    <button onclick="window.location.href='signin.html'"
+                        class="px-4 py-2 text-sm text-white rounded-full font-medium bg-gray-900/80 backdrop-blur">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+
+            <button class="md:hidden text-white">
+                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-20">
+        <section class="text-center mb-20">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <span
+                        class="inline-block bg-purple-500/10 text-purple-300 text-sm font-semibold px-4 py-2 rounded-full mb-8 animate-fade-in-up">💎
+                        Simple, Transparent Pricing</span>
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-white mb-8 leading-tight animate-fade-in-up">
+                        Security, Privacy, Freedom. <span class="hero-gradient-text">for Everyone.</span></h1>
+                    <p
+                        class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed animate-fade-in-up">
+                        Select a LeakShield plan to access your favorite content with lightning speed and unlimited
+                        data.</p>
+                    <div class="flex justify-center items-center gap-6 mb-8 animate-fade-in-up">
+                        <span class="flex items-center gap-2 text-gray-300"><svg class="w-5 h-5 text-green-400"
+                                fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd"></path>
+                            </svg>Open source</span>
+                        <span class="flex items-center gap-2 text-gray-300"><svg class="w-5 h-5 text-green-400"
+                                fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd"></path>
+                            </svg>No logs policy</span>
+                        <span class="flex items-center gap-2 text-gray-300"><svg class="w-5 h-5 text-green-400"
+                                fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd"></path>
+                            </svg>24/7 live support</span>
+                    </div>
+                    <div class="flex justify-center mb-12 animate-fade-in-up">
+                        <div class="bg-purple-500/10 p-1 rounded-xl border border-purple-500/20">
+                            <div class="flex bg-transparent rounded-lg">
+                                <button id="monthly-btn"
+                                    class="toggle-btn px-6 py-2 rounded-lg text-gray-300 font-semibold text-sm transition">Monthly</button>
+                                <button id="annually-btn"
+                                    class="toggle-btn px-6 py-2 rounded-lg text-gray-300 font-semibold text-sm transition">Annually</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <div class="container mx-auto px-6">
+                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                    <div class="pricing-card p-8 rounded-3xl text-center flex flex-col h-full">
+                        <div class="mb-6">
+                            <div
+                                class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-gray-500/20 to-gray-600/20 border border-gray-500/30 mb-4">
+                                <svg class="w-8 h-8 text-gray-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                                </svg></div>
+                            <h3 class="text-xl font-bold text-white mb-2">Personal</h3>
+                            <p class="text-gray-400 text-sm mb-6 h-12">For individuals who need basic protection and
+                                unlimited data.</p>
+                        </div>
+                        <div class="mb-8">
+                            <div class="text-4xl font-extrabold text-white mb-2">Free</div>
+                            <div class="text-gray-400 text-sm">Forever</div>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-left flex-grow">
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>1 device</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Basic protection</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Email support</li>
+                        </ul><button id="try-now-btn"
+                            class="cta-button-secondary w-full text-purple-300 hover:text-white font-semibold px-6 py-4 rounded-2xl text-lg mt-auto">Try
+                            Now</button>
+                    </div>
+
+                    <div class="pricing-card featured p-8 rounded-3xl text-center relative flex flex-col h-full">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2"><span
+                                class="best-deal-badge px-6 py-2 rounded-full text-white text-sm font-bold">⚡ Best
+                                Deal</span></div>
+                        <div class="mb-6 pt-4">
+                            <div
+                                class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500/20 to-indigo-500/20 border border-purple-500/30 mb-4">
+                                <svg class="w-8 h-8 text-purple-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+                                </svg></div>
+                            <h3 class="text-xl font-bold text-white mb-2">Starter</h3>
+                            <p class="text-gray-400 text-sm mb-6 h-12">For teams who need comprehensive protection and
+                                advanced features.</p>
+                        </div>
+                        <div class="mb-8">
+                            <div id="price-starter" class="text-4xl font-extrabold text-white mb-1">$3.99</div>
+                            <div id="term-starter" class="text-purple-300 text-base font-semibold mb-2">/month</div>
+                            <div id="offer-starter" class="text-sm text-gray-400">+3 EXTRA months</div>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-left flex-grow">
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Up to 5 devices</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Advanced protection</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Priority support</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Real-time monitoring</li>
+                        </ul><button
+                            class="cta-button w-full text-white font-semibold px-6 py-4 rounded-2xl text-lg mb-4 mt-auto">Get
+                            30-day free guarantee</button>
+                        <p class="text-xs text-gray-500">30-day money-back guarantee</p>
+                    </div>
+
+                    <div class="pricing-card p-8 rounded-3xl text-center flex flex-col h-full">
+                        <div class="mb-6">
+                            <div
+                                class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-orange-500/20 to-red-500/20 border border-orange-500/30 mb-4">
+                                <svg class="w-8 h-8 text-orange-300" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M15.75 4.5c0-1.38-1.12-2.5-2.5-2.5s-2.5 1.12-2.5 2.5c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5z" />
+                                </svg></div>
+                            <h3 class="text-xl font-bold text-white mb-2">Premium</h3>
+                            <p class="text-gray-400 text-sm mb-6 h-12">For enterprises who need comprehensive protection
+                                and dedicated support.</p>
+                        </div>
+                        <div class="mb-8">
+                            <div id="price-premium" class="text-4xl font-extrabold text-white mb-1">$7.99</div>
+                            <div id="term-premium" class="text-orange-300 text-base font-semibold mb-2">/month</div>
+                            <div id="offer-premium" class="text-sm text-gray-400">+3 EXTRA months</div>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-left flex-grow">
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Unlimited devices</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Enterprise protection</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Dedicated support</li>
+                            <li class="flex items-center gap-3 text-gray-300"><svg
+                                    class="w-5 h-5 check-icon flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                        clip-rule="evenodd"></path>
+                                </svg>Custom integrations</li>
+                        </ul><button
+                            class="cta-button-secondary w-full text-orange-300 hover:text-white font-semibold px-6 py-4 rounded-2xl text-lg mt-auto">Subscribe
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Compare <span
+                            class="hero-gradient-text">Plans</span></h2>
+                    <p class="text-xl text-gray-400 max-w-3xl mx-auto">See exactly what's included in each plan to find
+                        the perfect fit for your needs</p>
+                </div>
+                <div class="max-w-6xl mx-auto">
+                    <div class="comparison-table rounded-3xl overflow-hidden">
+                        <div
+                            class="bg-gradient-to-r from-purple-600/20 to-indigo-600/20 p-6 border-b border-gray-800/50">
+                            <div class="grid grid-cols-4 gap-6 items-center">
+                                <div></div>
+                                <div class="text-center">
+                                    <h4 class="text-white font-bold text-lg">Personal</h4>
+                                    <p class="text-gray-400 text-sm">Free</p>
+                                </div>
+                                <div class="text-center">
+                                    <h4 class="text-white font-bold text-lg">Starter</h4>
+                                    <p class="text-purple-300 text-sm font-semibold">$3.99/month</p>
+                                </div>
+                                <div class="text-center">
+                                    <h4 class="text-white font-bold text-lg">Premium</h4>
+                                    <p class="text-orange-300 text-sm font-semibold">$7.99/month</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid grid-cols-4 gap-6">
+                                <div
+                                    class="col-span-4 text-purple-300 font-bold pt-4 pb-2 text-sm tracking-widest uppercase">
+                                    Core Protection</div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Basic Data Leak Prevention</div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">AI Contextual Analysis</div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Cloud App Integrations</div>
+                                <div class="text-center text-gray-400 text-sm">1 App</div>
+                                <div class="text-center text-gray-300 text-sm">Up to 5 Apps</div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Endpoint Monitoring (USB/Print)</div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+
+                            <div class="grid grid-cols-4 gap-6">
+                                <div
+                                    class="col-span-4 text-purple-300 font-bold pt-6 pb-2 text-sm tracking-widest uppercase">
+                                    Management & Reporting</div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Real-time Dashboard</div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Role-Based Access Control</div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Compliance Dashboards (GDPR, HIPAA)</div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+
+                            <div class="grid grid-cols-4 gap-6">
+                                <div
+                                    class="col-span-4 text-purple-300 font-bold pt-6 pb-2 text-sm tracking-widest uppercase">
+                                    Support</div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Support Level</div>
+                                <div class="text-center text-gray-400 text-sm">Email Support</div>
+                                <div class="text-center text-gray-300 text-sm">Priority Email</div>
+                                <div class="text-center text-white text-sm font-semibold">24/7 Live Chat & Phone</div>
+                            </div>
+                            <div class="feature-row grid grid-cols-4 gap-6 py-4 items-center">
+                                <div class="text-white font-medium">Dedicated Account Manager</div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 cross-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                                <div class="text-center"><svg class="w-5 h-5 check-icon mx-auto" fill="currentColor"
+                                        viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"></path>
+                                    </svg></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Protect Your Data?</h2>
+                    <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">Start your free trial today and experience
+                        the peace of mind that comes with enterprise-grade data protection.</p>
+                    <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                        <button id="start-free-trial-btn" class="cta-button text-white font-semibold px-10 py-5 rounded-2xl text-lg">Start Free Trial →</button>
+                        <a href="mailto:rohanyadav1219@gmail.com" class="cta-button-secondary text-purple-300 hover:text-white font-semibold px-10 py-5 rounded-2xl text-lg text-center">Contact Sales</a>
+                    </div>
+                    <div class="mt-8 text-center">
+                        <p class="text-gray-500 text-sm">No credit card required • Cancel anytime • 30-day money-back
+                            guarantee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="pricing.js"></script>
+</body>
+
+</html>
